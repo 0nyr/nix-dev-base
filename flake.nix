@@ -69,7 +69,10 @@
             mupdf          # mutool
 
             # --- Misc tooling ---
-            parallel-full
+            # Use lean `parallel` (not `parallel-full`): the -full variant pulls a
+            # Perl SQL stack (DBD-CSV) that fails its tests on this nixpkgs pin and
+            # is only needed for niche features like `parallel --sql`.
+            parallel
             openjdk11
 
             # --- Dev utilities (search/inspect; speeds up tooling & agents) ---
