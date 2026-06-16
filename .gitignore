@@ -1,0 +1,10 @@
+# nix build symlinks
+result
+result-*
+
+# direnv / per-dir state (keep the path: store copy clean)
+.direnv/
+.envrc.local
+
+# stray dev venv (this repo shouldn't carry one)
+.venv/
