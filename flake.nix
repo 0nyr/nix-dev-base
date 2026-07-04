@@ -64,6 +64,7 @@
             # --- Document tooling (papers, PDFs) ---
             texlive.combined.scheme-full
             biber
+            bibtex-tidy # normalize/format .bib files (see bibtex-biblio skill)
             pandoc
             poppler-utils # pdftotext / pdfinfo / pdftoppm
             mupdf          # mutool
