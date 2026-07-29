@@ -109,6 +109,9 @@
             export CPLEX_ROOT=/home/onyr/cplex1210
             export BOOST_ROOT=/home/onyr/bapcod/bapcod-0.82.8/Tools/boost_1_76_0/build
             export LD_LIBRARY_PATH="/home/onyr/cplex1210/cplex/bin/x86-64_linux:''${LD_LIBRARY_PATH}"
+            # Hexaly Optimizer 15.0, installed with --noroot (no /usr/lib symlinks).
+            # Its libhexaly150.so ships in bin/, NOT in a lib/ directory.
+            export LD_LIBRARY_PATH="/home/onyr/hexaly150/bin:''${LD_LIBRARY_PATH}"
 
             # cibuildwheel is not in nixpkgs; install it as a uv-managed isolated
             # tool (like pipx) on first shell entry. Symlink lands in ~/.local/bin.
